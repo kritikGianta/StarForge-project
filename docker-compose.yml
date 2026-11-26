@@ -1,6 +1,8 @@
 services:
   heliosentry:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
     image: heliosentry:latest
     ports:
       - "8000:8000"

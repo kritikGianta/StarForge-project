@@ -99,6 +99,7 @@ NOAA live JSON ──► same feature code ──► predict ──► SHAP expl
 docker compose up --build
 # open http://localhost:8000
 ```
+On Windows, run this from PowerShell or CMD. Git Bash rewrites paths, and Compose v5 then fails with "additional privileges requested".
 
 **Local development:**
 ```bash
