@@ -1,0 +1,28 @@
+{
+ "events": [
+  {
+   "id": "may-2024",
+   "when": "3\u201316 May 2024",
+   "title": "The May 2024 superstorm",
+   "subtitle": "AR 13664 \u00b7 X8.6 \u00b7 strongest geomagnetic storm in 20 years"
+  },
+  {
+   "id": "oct-2024",
+   "when": "28 Sep \u2013 6 Oct 2024",
+   "title": "The X8.9 flare of 3 October",
+   "subtitle": "AR 13842 \u00b7 X7.0 and X8.9 within two days"
+  },
+  {
+   "id": "nov-2025",
+   "when": "7\u201316 Nov 2025",
+   "title": "November 2025 X-flares",
+   "subtitle": "AR 14274 \u00b7 X5.1 and X4.0"
+  },
+  {
+   "id": "feb-2026",
+   "when": "27 Jan \u2013 7 Feb 2026",
+   "title": "February 2026 X8.1",
+   "subtitle": "AR 14366 \u00b7 X8.1 and X4.2 \u00b7 73 M-flares in a week"
+  }
+ ]
+}

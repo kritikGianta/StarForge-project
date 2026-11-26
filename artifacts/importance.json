@@ -1,0 +1,227 @@
+[
+ {
+  "feature":"xr_bg_72h",
+  "mean_abs_shap":0.7395677667,
+  "label":"Background, 3 days"
+ },
+ {
+  "feature":"xr_now",
+  "mean_abs_shap":0.7065998072,
+  "label":"Current X-ray level"
+ },
+ {
+  "feature":"xr_mean_24h",
+  "mean_abs_shap":0.5268715899,
+  "label":"Average flux, 24 h"
+ },
+ {
+  "feature":"xr_bg_24h",
+  "mean_abs_shap":0.4957433926,
+  "label":"Background level"
+ },
+ {
+  "feature":"xr_max_6h",
+  "mean_abs_shap":0.4763078864,
+  "label":"Peak flux, last 6 h"
+ },
+ {
+  "feature":"xr_hours_c_24h",
+  "mean_abs_shap":0.3941134774,
+  "label":"Hours at C-level"
+ },
+ {
+  "feature":"xr_max_72h",
+  "mean_abs_shap":0.350589213,
+  "label":"Peak flux, last 72 h"
+ },
+ {
+  "feature":"xr_max_1h",
+  "mean_abs_shap":0.3279081109,
+  "label":"Peak flux, last hour"
+ },
+ {
+  "feature":"xr_max_24h",
+  "mean_abs_shap":0.2792684541,
+  "label":"Peak flux, last 24 h"
+ },
+ {
+  "feature":"fl_nc_24h",
+  "mean_abs_shap":0.1696049305,
+  "label":"C flares, 24 h"
+ },
+ {
+  "feature":"fl_nm_72h",
+  "mean_abs_shap":0.1582938068,
+  "label":"M flares, 72 h"
+ },
+ {
+  "feature":"ar_lam_27d",
+  "mean_abs_shap":0.1447865822,
+  "label":"27-day activity"
+ },
+ {
+  "feature":"xr_max_3h",
+  "mean_abs_shap":0.1346980693,
+  "label":"Peak flux, last 3 h"
+ },
+ {
+  "feature":"ar_area_27d",
+  "mean_abs_shap":0.1163582696,
+  "label":"27-day spot area"
+ },
+ {
+  "feature":"fl_nm_27d",
+  "mean_abs_shap":0.1129871434,
+  "label":"M flares, 27 days"
+ },
+ {
+  "feature":"ar_mag_max",
+  "mean_abs_shap":0.1111658705,
+  "label":"Magnetic complexity"
+ },
+ {
+  "feature":"xr_hours_m_72h",
+  "mean_abs_shap":0.103925804,
+  "label":"Hours at M-level"
+ },
+ {
+  "feature":"ar_area_max",
+  "mean_abs_shap":0.0868673516,
+  "label":"Largest region"
+ },
+ {
+  "feature":"fl_nm_81d",
+  "mean_abs_shap":0.0818985722,
+  "label":"M flares, 81 days"
+ },
+ {
+  "feature":"xr_std_6h",
+  "mean_abs_shap":0.0792089174,
+  "label":"Flux variability"
+ },
+ {
+  "feature":"ar_area_total",
+  "mean_abs_shap":0.0709231545,
+  "label":"Total spot area"
+ },
+ {
+  "feature":"ar_pen_max",
+  "mean_abs_shap":0.0645686864,
+  "label":"Penumbra size"
+ },
+ {
+  "feature":"ar_spots",
+  "mean_abs_shap":0.0636745908,
+  "label":"Number of spots"
+ },
+ {
+  "feature":"fl_nm_24h",
+  "mean_abs_shap":0.058336246,
+  "label":"M flares, 24 h"
+ },
+ {
+  "feature":"xr_excess",
+  "mean_abs_shap":0.0536145977,
+  "label":"Flux above background"
+ },
+ {
+  "feature":"fl_nc_72h",
+  "mean_abs_shap":0.0522984929,
+  "label":"C flares, 72 h"
+ },
+ {
+  "feature":"ar_n_delta",
+  "mean_abs_shap":0.0454275744,
+  "label":"Delta-spot regions"
+ },
+ {
+  "feature":"xr_trend_24h",
+  "mean_abs_shap":0.0418574071,
+  "label":"24-hour trend"
+ },
+ {
+  "feature":"ar_n_bg",
+  "mean_abs_shap":0.041079681,
+  "label":"Complex regions"
+ },
+ {
+  "feature":"ar_p_mcintosh",
+  "mean_abs_shap":0.040408376,
+  "label":"McIntosh probability"
+ },
+ {
+  "feature":"fl_hours_since_c",
+  "mean_abs_shap":0.0380747331,
+  "label":"Time since C flare"
+ },
+ {
+  "feature":"ar_extent_max",
+  "mean_abs_shap":0.0346182976,
+  "label":"Region extent"
+ },
+ {
+  "feature":"fl_hours_since_x",
+  "mean_abs_shap":0.0332669029,
+  "label":"Time since X flare"
+ },
+ {
+  "feature":"ar_n",
+  "mean_abs_shap":0.0329631159,
+  "label":"Sunspot regions"
+ },
+ {
+  "feature":"xr_trend_1h",
+  "mean_abs_shap":0.0262803584,
+  "label":"1-hour trend"
+ },
+ {
+  "feature":"ar_comp_max",
+  "mean_abs_shap":0.0188815267,
+  "label":"Spot compactness"
+ },
+ {
+  "feature":"ar_lam_max",
+  "mean_abs_shap":0.0152606806,
+  "label":"Most flare-prone region"
+ },
+ {
+  "feature":"xr_trend_6h",
+  "mean_abs_shap":0.014436083,
+  "label":"6-hour trend"
+ },
+ {
+  "feature":"fl_nx_27d",
+  "mean_abs_shap":0.0140517411,
+  "label":"X flares, 27 days"
+ },
+ {
+  "feature":"fl_nx_72h",
+  "mean_abs_shap":0.0119543693,
+  "label":"X flares, 72 h"
+ },
+ {
+  "feature":"fl_hours_since_m",
+  "mean_abs_shap":0.0119289683,
+  "label":"Time since M flare"
+ },
+ {
+  "feature":"ar_zur_max",
+  "mean_abs_shap":0.0098689438,
+  "label":"Zurich class"
+ },
+ {
+  "feature":"ar_lam_sum",
+  "mean_abs_shap":0.0074996865,
+  "label":"McIntosh flare rate"
+ },
+ {
+  "feature":"xr_valid_24h",
+  "mean_abs_shap":0.0055639233,
+  "label":"Data coverage"
+ },
+ {
+  "feature":"ar_age_h",
+  "mean_abs_shap":0.0013150567,
+  "label":"Region report age"
+ }
+]

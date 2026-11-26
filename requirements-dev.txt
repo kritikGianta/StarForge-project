@@ -1,0 +1,9 @@
+# full pipeline: download, dataset, training, evaluation, tests
+-r requirements.txt
+xarray==2026.9.0
+netCDF4==1.7.5.1.post1
+h5netcdf==1.8.3
+mlflow==3.18.0
+matplotlib==3.11.2
+pytest==9.2.0
+httpx==0.28.1

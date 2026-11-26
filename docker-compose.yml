@@ -1,0 +1,14 @@
+services:
+  heliosentry:
+    build: .
+    image: heliosentry:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - HELIO_POLL_SECONDS=60
+    volumes:
+      - live-data:/app/data          # forecast log + cached NOAA responses survive restarts
+    restart: unless-stopped
+
+volumes:
+  live-data:
